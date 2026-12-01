@@ -255,7 +255,7 @@
                     android:id="@+id/tvProjectLink"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:text="https://github.com/sharifah777/Electricity-Bill-Calculator"
+                    android:text="https://github.com/sharifah777/ElectricityBillCalculator"
                     android:textSize="14sp"
                     android:textColor="#3976A8"
                     android:textColorLink="#3976A8"

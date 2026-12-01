@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#E5EDF5">
+
+    <ImageView
+        android:id="@+id/imgSplashLogo"
+        android:layout_width="180dp"
+        android:layout_height="180dp"
+        android:src="@drawable/billy"
+        android:scaleType="fitCenter"
+        android:contentDescription="Electricity Bill Calculator Logo" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Billy"
+        android:textColor="#607F9D"
+        android:textSize="32sp"
+        android:textStyle="bold|italic"
+        android:fontFamily="cursive"
+        android:gravity="center"
+        android:layout_marginTop="5dp" />
+
+</LinearLayout>

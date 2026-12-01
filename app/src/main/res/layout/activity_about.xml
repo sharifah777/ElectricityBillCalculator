@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#E5EFF8"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="About This Application"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="#294D70"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electricity Bill Calculator"
+            android:textSize="14sp"
+            android:textColor="#526F89"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:layout_marginBottom="22dp" />
+
+        <!-- student information -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            app:cardBackgroundColor="#F8FAFD"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="4dp"
+            app:cardUseCompatPadding="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Student Information"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#345F83"
+                    android:fontFamily="sans-serif-medium"
+                    android:layout_marginBottom="15dp" />
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="136dp"
+                    android:layout_height="136dp"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="5dp"
+                    android:layout_marginBottom="18dp"
+                    app:cardCornerRadius="22dp"
+                    app:cardElevation="3dp"
+                    app:cardBackgroundColor="#FFFFFF"
+                    app:cardUseCompatPadding="false">
+
+                    <ImageView
+                        android:id="@+id/imgStudent"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:contentDescription="Student photo"
+                        android:scaleType="centerCrop"
+                        android:src="@drawable/student_photo" />
+
+                </androidx.cardview.widget.CardView>
+
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:background="#D7E5F0"
+                    android:layout_marginBottom="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="FULL NAME"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:textColor="#7189A0"
+                    android:fontFamily="sans-serif-medium"
+                    android:paddingTop="5dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="SHARIFAH NORHAMIZAH BINTI SYED OSMAN"
+                    android:textColor="#3F5F7A"
+                    android:textSize="15sp"
+                    android:fontFamily="sans-serif"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="STUDENT ID"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:textColor="#7189A0"
+                    android:fontFamily="sans-serif-medium" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="2024414898"
+                    android:textSize="15sp"
+                    android:textColor="#3F5F7A"
+                    android:fontFamily="sans-serif"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="GROUP"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:textColor="#7189A0"
+                    android:fontFamily="sans-serif-medium" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="CDCS2405C"
+                    android:textSize="15sp"
+                    android:textColor="#3F5F7A"
+                    android:fontFamily="sans-serif"
+                    android:paddingTop="4dp"
+                    android:paddingBottom="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="COURSE CODE"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:textColor="#7189A0"
+                    android:fontFamily="sans-serif-medium" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="ICT602"
+                    android:textSize="15sp"
+                    android:textColor="#3F5F7A"
+                    android:fontFamily="sans-serif"
+                    android:paddingTop="4dp" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="COURSE NAME"
+                    android:textSize="11sp"
+                    android:textStyle="bold"
+                    android:textColor="#7189A0"
+                    android:fontFamily="sans-serif-medium"
+                    android:layout_marginTop="12dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Mobile Technology and Development"
+                    android:textSize="15sp"
+                    android:textColor="#3F5F7A"
+                    android:fontFamily="sans-serif"
+                    android:paddingTop="4dp" />
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- application instructions -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            app:cardBackgroundColor="#F8FAFD"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="4dp"
+            app:cardUseCompatPadding="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Application Instructions"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#345F83"
+                    android:fontFamily="sans-serif-medium"
+                    android:layout_marginBottom="15dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="1. Select the month for your electricity bill.&#10;&#10;2. Enter your electricity usage in kWh.&#10;&#10;3. Select the applicable rebate percentage.&#10;&#10;4. Press Calculate Bill to view the total charges, rebate amount and final cost.&#10;&#10;5. Tap the Save Bill button to save your calculated electricity bill for future reference.&#10;&#10;6. Select View Bill History to view your saved electricity bills.&#10;&#10;7. Select a bill from the list to view its details.&#10;&#10;8. Edit the bill information and press Update Bill to save the changes.&#10;&#10;9. Press Delete Bill to remove a saved record."
+                    android:textSize="14sp"
+                    android:textColor="#405D76"
+                    android:fontFamily="sans-serif"
+                    android:lineSpacingExtra="6dp" />
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="18dp"
+            app:cardBackgroundColor="#F8FAFD"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="4dp"
+            app:cardUseCompatPadding="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Project Website / GitHub"
+                    android:textSize="19sp"
+                    android:textStyle="bold"
+                    android:textColor="#345F83"
+                    android:fontFamily="sans-serif-medium"
+                    android:layout_marginBottom="10dp" />
+
+                <TextView
+                    android:id="@+id/tvProjectLink"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="https://github.com/sharifah777/Electricity-Bill-Calculator"
+                    android:textSize="14sp"
+                    android:textColor="#3976A8"
+                    android:textColorLink="#3976A8"
+                    android:textStyle="bold"
+                    android:fontFamily="sans-serif"
+                    android:autoLink="web"
+                    android:linksClickable="true"
+                    android:padding="10dp"
+                    android:background="#E8F1F9" />
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- copyright -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="© 2026 Electricity Bill Calculator. All Rights Reserved."
+            android:textSize="12sp"
+            android:textColor="#617C95"
+            android:fontFamily="sans-serif"
+            android:gravity="center"
+            android:padding="15dp" />
+
+        <Button
+            android:id="@+id/btnAboutBack"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="Back"
+            android:textAllCaps="false"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#648EAF"
+            android:stateListAnimator="@null"
+            android:layout_marginTop="5dp"
+            android:layout_marginBottom="18dp"
+            app:cornerRadius="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>
